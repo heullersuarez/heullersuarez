@@ -1,38 +1,92 @@
-<h2 align="left">Olá👋! Bem-vindo ao meu perfil do github</h2>
+# Hi, I'm Heuller Soares 👋
 
-###
+### Full Stack Developer | React · React Native · Node.js · TypeScript
 
-<p align="left">Meu nome é Héuller e atuo como desenvolvedor full stack. Sou de Minas Gerais, Brasil 🇧🇷</p>
+📍 Based in Australia 🇦🇺 | Originally from Brazil 🇧🇷
 
-###
+I'm a Full Stack Developer passionate about building software solutions, developing web and mobile applications, and designing backend systems.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-</div>
+I enjoy turning ideas into functional products, working across the entire development process — from user interfaces to APIs, databases and application architecture.
 
-###
+I'm currently focused on growing my career in software development and exploring opportunities in the Australian tech industry.
 
-<img align="right" height="200" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXc4dzJ1ajVtaXd0a2FrOW4zbTUybTRtYWVuZ3p0a3NndjdpZmptOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JvTfMyblSjOLfD6DF1/giphy.gif"  />
+---
 
-###
+## 🛠️ Tech Stack
 
-<div align="left">
-  <a href="https://www.instagram.com/heullersuarez/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,prisma" />
+</p>
+
+### Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts" />
+</p>
+
+### Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### Unidos FC
+
+**Football Team Management Platform**
+
+A mobile application designed to simplify amateur football team management, combining player records, match statistics, rankings and financial operations.
+
+**Technologies:** React Native · Expo · TypeScript · REST API
+
+[View Repository](https://github.com/heullersuarez/unidos)
+
+### Guardião
+
+**Legal Management Platform**
+
+A software project focused on managing legal contracts, financial records and payment operations.
+
+**Technologies:** Node.js · PostgreSQL · REST API
+
+*Repository link to be added.*
+
+---
+
+## 💡 Areas of Interest
+
+- Full Stack Development
+- Backend Development
+- REST API Design & Integration
+- Database Design and Management
+- Mobile Application Development
+- Software Architecture 
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, exchanging ideas and exploring opportunities in the technology industry.
+
+<p>
+  <a href="https://www.linkedin.com/in/heuller-soares/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="https://www.linkedin.com/in/heuller-soares/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  <a href="https://github.com/heullersuarez">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-</div>
+</p>
 
-###
+**Heuller Soares**
+Full Stack Developer 🇧🇷 🇦🇺
